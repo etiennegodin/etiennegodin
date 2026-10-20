@@ -1,58 +1,53 @@
 # Hello I'm Étienne!
-Montreal-based former Lookdev Technical Director at Framestore — 8 years in film and episodic VFX production — switching into ML engineering and software development.
-
-After working inside large production pipelines for years, I realized I was more drawn to understanding the underlying logic and structure of systems than the outputs they produced. ML felt like the natural space to develop that further.
+Montreal-based former Lookdev Technical Director at Framestore with 8 years in film and episodic VFX. I’m transitioning into ML engineering and software development, drawn to the systems and logic behind complex production pipelines.
 
 iNaturalist observations turned out to be a surprisingly rich problem to learn on: messy real-world data, genuine domain constraints, and a meaningful use case — the kind of problem I'm looking for, whatever the field.
 
-Starting a B.Sc. in Computer Science & Mathematics at Université de Montréal in Fall 2026.
+Bachelor’s student in Computer Science at Université de Montréal (Fall 2026–present).
 
 ---
 
 ## What I'm working on
 
+### [inat-phenology-cv](https://github.com/etiennegodin/inat-phenology-cv)
+An end-to-end deep-learning project that classifies plant phenological stages from multiple iNaturalist photos per observation in Québec.
+
+Attention-based multiple-instance learning (CLAM-MB) or cross-attention on swappable backbones (BioCLIP, BioCLIP 2, DINOv3) for each observation's bag of photos. 
+
+Includes Hydra-configured experiments, MLflow tracking, Optuna tuning, Cleanlab label audits, and an inference pipeline that predicts from an iNaturalist URL.
+
+`PyTorch` · `DuckDB` · `Hydra` ·  `MLflow` · `Optuna` · `Cleanlab`
+
 ### [inat-obs-scorer](https://github.com/etiennegodin/inat-obs-scorer)
-Probabilistic ranking engine for iNaturalist expert review queues.
 
-A production-style ML pipeline designed to solve the "discovery gap" for Québec plant observations—routing expert identifier attention toward observations cases that fail to self-resolve within 7 days.
+A probabilistic ranking system that helps route Québec plant observations on iNaturalist to expert reviewers when they remain unresolved after 7 days.
 
-Performance: 3.29× lift at 94% precision (top 5% of test set; $n=1,374$) on held-out 2024 data.
+Achieved **3.29× lift at 94% precision** on held-out 2024 data (top 5% of the test set; *n* = 1,374).
 
-Operational Flexibility: Designed for varying reviewer bandwidth with configurable operating points: High-Recall (90%) for broad discovery and Balanced (75%) for high-confidence queue management.
+Uses strict temporal validation, Bayesian-shrunk observer and taxon features, and species-confusion graph features. 
 
-Engineering Rigor: Implements a strict temporal split strategy with gap buffers to mitigate four distinct leakage vectors (Label, Feature, Split, and CV).
+Includes configurable high-recall and balanced operating points.
 
-Domain Logic: Re-derives Research Grade labels via a DuckDB table macro implementing the iNaturalist community taxon algorithm.
-
-Feature Engineering: Leverages Bayesian-shrunk observer/taxon history and species confusion graph topology (55k edges) via DuckPGQ.
-
-Stack: Python (3.12), DuckDB, LightGBM, Optuna, MLflow, DVC.
-
----
-
-### [NukeKit](https://github.com/etiennegodin/NukeKit)
-**Gizmo version control for Nuke compositors**
-
-Built as an exercise in software architecture — four-layer design, ManifestStore persistence, typed exception hierarchy, atomic writes. A small project but a useful one for learning how to structure Python systems properly.
+`LightGBM` · `scikit-learn` · `SHAP` · `DuckDB` · `MLflow` · `Optuna` ·  `DVC` 
 
 ---
 
 ## Stack
 
 ```
-Python · SQL · DuckDB · LightGBM · scikit-learn · Optuna · MLflow · SHAP · DVC · Git · Linux
+Python · SQL · DuckDB · PyTorch · LightGBM · scikit-learn · Optuna · MLflow · SHAP · DVC · Git · Linux
 ```
 
 ## Background
 
 Previously: Lookdev Technical Director at Framestore (8 years)  
-Worked on look development for CG assets across major film and episodic productions including *How to Train Your Dragon*, *Fallout SE1*, *Captain Marvel* and others    
+Worked on look development for CG assets on film and episodic productions including *How to Train Your Dragon*, *Fallout SE1*, *Captain Marvel* and others    
 
 ---
 
 ## Looking for
 
-ML Engineering / Data Engineering / Backend Internships (Montreal · Available Summer 2026)     
+ML Engineering, Data Engineering, or Backend Engineering internships   
 Seeking roles where I can apply 8 years of production pipeline experience to scalable machine learning systems and data-intensive backends.
 
 etiennegodin@duck.com · [linkedin.com/in/etiennegodin](https://linkedin.com/in/etiennegodin)
