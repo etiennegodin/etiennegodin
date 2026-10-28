@@ -1,18 +1,20 @@
 # Hello I'm Étienne!
 Montreal-based former Lookdev Technical Director at Framestore with 8 years in film and episodic VFX. I’m transitioning into ML engineering and software development, drawn to the systems and logic behind complex production pipelines.
 
-iNaturalist observations turned out to be a surprisingly rich problem to learn on: messy real-world data, genuine domain constraints, and a meaningful use case — the kind of problem I'm looking for, whatever the field.
+I've been a long-time iNaturalist user and am fascinated by plants and fungi. When I realized it's crowdsourced data could power real-world ML projects with messy observations and genuine constraints it felt natural to build on that passion.
 
-Bachelor’s student in Computer Science at Université de Montréal (Fall 2026–present).
+Bachelor’s student in Computer Science at Université de Montréal.
 
 ---
 
 ## What I'm working on
 
 ### [inat-phenology-cv](https://github.com/etiennegodin/inat-phenology-cv)
-An end-to-end deep-learning project that classifies plant phenological stages from multiple iNaturalist photos per observation in Québec.
+An end-to-end deep-learning project that classifies plant phenological stages from multiple iNaturalist photos per observation.
 
-Attention-based multiple-instance learning (CLAM-MB) or cross-attention on swappable backbones (BioCLIP, BioCLIP 2, DINOv3) for each observation's bag of photos. 
+Uses attention-based learning to reason about sets of photos rather than individual images, with swappable vision-transformer backbones (BioCLIP, BioCLIP 2, DINOv3).
+
+Achieved **86.2% macro PR_AUC** across three phenological stages; improving label quality with Cleanlab.
 
 Includes Hydra-configured experiments, MLflow tracking, Optuna tuning, Cleanlab label audits, and an inference pipeline that predicts from an iNaturalist URL.
 
@@ -20,7 +22,7 @@ Includes Hydra-configured experiments, MLflow tracking, Optuna tuning, Cleanlab 
 
 ### [inat-obs-scorer](https://github.com/etiennegodin/inat-obs-scorer)
 
-A probabilistic ranking system that helps route Québec plant observations on iNaturalist to expert reviewers when they remain unresolved after 7 days.
+A probabilistic ranking system that routes unresolved Québec plant observations to expert reviewers on iNaturalist after 7 days.
 
 Achieved **3.29× lift at 94% precision** on held-out 2024 data (top 5% of the test set; *n* = 1,374).
 
@@ -40,14 +42,15 @@ Python · SQL · DuckDB · PyTorch · LightGBM · scikit-learn · Optuna · MLfl
 
 ## Background
 
-Previously: Lookdev Technical Director at Framestore (8 years)  
-Worked on look development for CG assets on film and episodic productions including *How to Train Your Dragon*, *Fallout SE1*, *Captain Marvel* and others    
+Lookdev Technical Director, Framestore 
+
+CG asset look development on film and episodic productions including How to Train Your Dragon, Fallout SE1, Captain Marvel.   
 
 ---
 
 ## Looking for
 
 ML Engineering, Data Engineering, or Backend Engineering internships   
-Seeking roles where I can apply 8 years of production pipeline experience to scalable machine learning systems and data-intensive backends.
+Seeking roles where I can apply years of production pipeline experience to scalable machine learning systems.
 
-etiennegodin@duck.com · [linkedin.com/in/etiennegodin](https://linkedin.com/in/etiennegodin)
+etiennegodin@duck.com · [linkedin.com/in/etiennegodin](https://linkedin.com/in/etiennegodin) · [github.com/etiennegodin](https://github.com/etiennegodin)
