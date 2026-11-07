@@ -14,8 +14,6 @@ An end-to-end deep-learning project that classifies plant phenological stages fr
 
 Uses attention-based learning to reason about sets of photos rather than individual images, with swappable vision-transformer backbones (BioCLIP, BioCLIP 2, DINOv3).
 
-Achieved **86.2% macro PR_AUC** across three phenological stages; improving label quality with Cleanlab.
-
 Includes Hydra-configured experiments, MLflow tracking, Optuna tuning, Cleanlab label audits, and an inference pipeline that predicts from an iNaturalist URL.
 
 `PyTorch` · `DuckDB` · `Hydra` ·  `MLflow` · `Optuna` · `Cleanlab`
