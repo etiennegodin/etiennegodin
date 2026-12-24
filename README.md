@@ -10,14 +10,15 @@ Bachelor’s student in Computer Science at Université de Montréal.
 ## What I'm working on
 
 ### [inat-phenology-cv](https://github.com/etiennegodin/inat-phenology-cv)
-An end-to-end deep-learning project that classifies plant phenological stages from multiple iNaturalist photos per observation.
+An end-to-end multi-instance vision system that classifies plant phenology (flowering, fruiting, budding) from variable-length sets of iNaturalist photos (106k observations / 173k photos).
 
-Uses attention-based learning to reason about sets of photos rather than individual images, with swappable vision-transformer backbones (BioCLIP, BioCLIP 2, DINOv3).
+Achieved 0.828 macro PR-AUC normalized excess (0.858 raw PR-AUC) on held-out observers and 0.705 on completely unseen species, outperforming a metadata-only LightGBM baseline by +0.12 to +0.48 across geographic and taxonomic OOD splits (verified via paired observer-cluster bootstrap).
 
-Includes Hydra-configured experiments, MLflow tracking, Optuna tuning, Cleanlab label audits, and an inference pipeline that predicts from an iNaturalist URL.
+Pairs swappable vision backbones (BioCLIP 2, DINOv3) with attention pooling (CLAM-MB and patch cross-attention) and a sharded 2-byte memmap embedding cache for fast ablations on single-GPU budgets.
 
-`PyTorch` · `DuckDB` · `Hydra` ·  `MLflow` · `Optuna` · `Cleanlab`
+Includes a leak-free DuckDB/SQL GBIF curation pipeline, Hydra/MLflow experiment tracking, and URL-to-prediction inference.
 
+`PyTorch` · `timm` · `open_clip` · `DuckDB` · `Hydra` · `MLflow` · `LightGBM`
 ### [inat-obs-scorer](https://github.com/etiennegodin/inat-obs-scorer)
 
 A probabilistic ranking system that routes unresolved Québec plant observations to expert reviewers on iNaturalist after 7 days.
