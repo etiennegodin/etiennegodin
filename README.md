@@ -10,6 +10,9 @@ Bachelor’s student in Computer Science at Université de Montréal.
 ## What I'm working on
 
 ### [inat-phenology-cv](https://github.com/etiennegodin/inat-phenology-cv)
+
+[![Live Demo](https://img.shields.io/badge/%F0%9F%A4%97%20Live%20Demo-HF%20Space-FFD21E)](https://huggingface.co/spaces/etiennegodin/inat-phenology-cv)
+
 An end-to-end multi-instance vision system that classifies flowering plant life-cycle stages (flowering, fruiting, budding) from multi-photo iNaturalist observations, built on a custom 106k-observation / 173k-photo benchmark I curated from raw GBIF records.
 
 Covers the full ML lifecycle: a DuckDB/SQL data curation and photo-ingestion pipeline with leak-free splits, a custom 16-bit embedding cache for fast single-GPU training, Hydra/MLflow experiment orchestration, and a FastAPI inference app that scores any iNaturalist URL.
