@@ -15,7 +15,7 @@ Bachelor’s student in Computer Science at Université de Montréal.
 
 An end-to-end multi-instance vision system that classifies flowering plant life-cycle stages (flowering, fruiting, budding) from multi-photo iNaturalist observations, built on a custom 106k-observation / 173k-photo benchmark I curated from raw GBIF records.
 
-Covers the full ML lifecycle: a DuckDB/SQL data curation and photo-ingestion pipeline with leak-free splits, a custom 16-bit embedding cache for fast single-GPU training, Hydra/MLflow experiment orchestration, and a FastAPI inference app that scores any iNaturalist URL.
+Covers the full ML lifecycle: a DuckDB/SQL data curation and photo-ingestion pipeline with leak-free splits, a custom 16-bit embedding cache for fast single-GPU training, Hydra/MLflow experiment orchestration with a live web demo that scores any iNaturalist observation URL.
 
 Combines BioCLIP 2 and DINOv3 backbones with multi-image attention pooling - reaching 0.858 macro PR-AUC on held-out observers and generalizing strongly across new regions and unseen plant genera, far ahead of metadata-only LightGBM baselines.
 
