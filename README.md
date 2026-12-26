@@ -10,13 +10,11 @@ Bachelor’s student in Computer Science at Université de Montréal.
 ## What I'm working on
 
 ### [inat-phenology-cv](https://github.com/etiennegodin/inat-phenology-cv)
-An end-to-end multi-instance vision system that classifies plant phenology (flowering, fruiting, budding) from variable-length sets of iNaturalist photos (106k observations / 173k photos).
+An end-to-end multi-instance vision system that classifies flowering plant life-cycle stages (flowering, fruiting, budding) from multi-photo iNaturalist observations, built on a custom 106k-observation / 173k-photo benchmark I curated from raw GBIF records.
 
-Achieved 0.828 macro PR-AUC normalized excess (0.858 raw PR-AUC) on held-out observers and 0.705 on completely unseen species, outperforming a metadata-only LightGBM baseline by +0.12 to +0.48 across geographic and taxonomic OOD splits (verified via paired observer-cluster bootstrap).
+Covers the full ML lifecycle: a DuckDB/SQL data curation and photo-ingestion pipeline with leak-free splits, a custom 16-bit embedding cache for fast single-GPU training, Hydra/MLflow experiment orchestration, and a FastAPI inference app that scores any iNaturalist URL.
 
-Pairs swappable vision backbones (BioCLIP 2, DINOv3) with attention pooling (CLAM-MB and patch cross-attention) and a sharded 2-byte memmap embedding cache for fast ablations on single-GPU budgets.
-
-Includes a leak-free DuckDB/SQL GBIF curation pipeline, Hydra/MLflow experiment tracking, and URL-to-prediction inference.
+Combines BioCLIP 2 and DINOv3 backbones with multi-image attention pooling - reaching 0.858 macro PR-AUC on held-out observers and generalizing strongly across new regions and unseen plant genera, far ahead of metadata-only LightGBM baselines.
 
 `PyTorch` · `timm` · `open_clip` · `DuckDB` · `Hydra` · `MLflow` · `LightGBM`
 ### [inat-obs-scorer](https://github.com/etiennegodin/inat-obs-scorer)
