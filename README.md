@@ -9,7 +9,7 @@ Bachelor’s student in Computer Science at Université de Montréal.
 
 ## What I'm working on
 
-### [inat-phenology-cv](https://github.com/etiennegodin/inat-phenology-cv)
+### [plant-phenology](https://github.com/etiennegodin/inat-phenology-cv)
 
 [![Live Demo](https://img.shields.io/badge/%F0%9F%A4%97%20Live%20Demo-HF%20Space-FFD21E)](https://huggingface.co/spaces/etiennegodin/inat-phenology-cv)
 
