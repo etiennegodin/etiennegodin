@@ -1,26 +1,33 @@
-# Hello I'm Étienne!
-Montreal-based former Lookdev Technical Director at Framestore with 8 years in film and episodic VFX. I’m transitioning into ML engineering and software development, drawn to the systems and logic behind complex production pipelines.
+# Hello, I'm Étienne!
 
-I've been a long-time iNaturalist user and am fascinated by plants and fungi. When I realized it's crowdsourced data could power real-world ML projects with messy observations and genuine constraints it felt natural to build on that passion.
+Montréal-based B.Sc. Computer Science student at Université de Montréal pivoting into Machine Learning after 8 years in feature-film and episodic VFX production at Framestore.
 
-Bachelor’s student in Computer Science at Université de Montréal.
+I'm a longtime iNaturalist user fascinated by plants and fungi. Its crowdsourced data is messy and shifts across places and species, which makes it a great playground for real-world ML.
 
----
+**Looking for Summer 2027 internships** in Machine Learning, Computer Vision, or Data Science — [etiennegodin@duck.com](mailto:etiennegodin@duck.com)
 
-## What I'm working on
+[![Portfolio](https://img.shields.io/badge/Portfolio-etiennegodin.github.io-1C2B4A)](https://etiennegodin.github.io)
+[![Hugging Face](https://img.shields.io/badge/%F0%9F%A4%97_Hugging_Face-etiennegodin-FFD21E)](https://huggingface.co/etiennegodin)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-etiennegodin-0A66C2)](https://linkedin.com/in/etiennegodin)
 
-### [plant-phenology](https://github.com/etiennegodin/inat-phenology-cv)
 
-[![Live Demo](https://img.shields.io/badge/%F0%9F%A4%97%20Live%20Demo-HF%20Space-FFD21E)](https://huggingface.co/spaces/etiennegodin/inat-phenology-cv)
+## Featured Projects
 
-An end-to-end multi-instance vision system that classifies flowering plant life-cycle stages (flowering, fruiting, budding) from multi-photo iNaturalist observations, built on a custom 106k-observation / 173k-photo benchmark I curated from raw GBIF records.
+### [plant-phenology](https://github.com/etiennegodin/plant-phenology) — Multi-Image Plant Phenology Vision System
 
-Covers the full ML lifecycle: a DuckDB/SQL data curation and photo-ingestion pipeline with leak-free splits, a custom 16-bit embedding cache for fast single-GPU training, Hydra/MLflow experiment orchestration with a live web demo that scores any iNaturalist observation URL.
+[![Live Demo](https://img.shields.io/badge/%F0%9F%A4%97_Live_Demo-HF_Space-FFD21E)](https://huggingface.co/spaces/etiennegodin/inat-plant-phenology)
+[![HF Dataset](https://img.shields.io/badge/%F0%9F%A4%97_Dataset-107k_Obs-1C2B4A)](https://huggingface.co/datasets/etiennegodin/inat-plant-phenology-cc-by-nc-107k)
 
-Combines BioCLIP 2 and DINOv3 backbones with multi-image attention pooling - reaching 0.858 macro PR-AUC on held-out observers and generalizing strongly across new regions and unseen plant genera, far ahead of metadata-only LightGBM baselines.
+End-to-end computer vision benchmark and Python package classifying co-occurring plant life-cycle stages (flowering, fruiting, flower budding) from multi-photo observations. I curated its 107k observations and 174k photos from raw GBIF records.
+
+- **Generalizes beyond metadata shortcuts:** Reaches `0.858` Macro PR-AUC on held-out observers (vs. `0.771` for a metadata-only LightGBM trained on date, location, and taxonomy) and `0.773` vs. `0.491` on 26 unseen plant genera where seasonal and species priors break down.
+- **Leak-checked data pipeline:** Built with DuckDB/SQL, with no observers shared between training and evaluation sets
+- **Open models & live app:** Published two calibrated open-weight models [`plant-phenology-bioclip2`](https://huggingface.co/etiennegodin/plant-phenology-bioclip2) and [`plant-phenology-dinov3`](https://huggingface.co/etiennegodin/plant-phenology-dinov3), plus a [live app](https://huggingface.co/spaces/etiennegodin/inat-plant-phenology) that scores any iNaturalist observation URL.
+
 
 `PyTorch` · `timm` · `open_clip` · `DuckDB` · `Hydra` · `MLflow` · `LightGBM`
-### [inat-obs-scorer](https://github.com/etiennegodin/inat-obs-scorer)
+
+### [inat-obs-scorer](https://github.com/etiennegodin/inat-obs-scorer) - Expert Review Prioritization Engine
 
 A probabilistic ranking system that routes unresolved Québec plant observations to expert reviewers on iNaturalist after 7 days.
 
@@ -30,27 +37,18 @@ Uses strict temporal validation, Bayesian-shrunk observer and taxon features, an
 
 Includes configurable high-recall and balanced operating points.
 
-`LightGBM` · `scikit-learn` · `SHAP` · `DuckDB` · `MLflow` · `Optuna` ·  `DVC` 
+`LightGBM` · `scikit-learn` · `SHAP` · `DuckDB` · `MLflow` · `Optuna` 
 
----
 
 ## Stack
 
 ```
-Python · SQL · DuckDB · PyTorch · LightGBM · scikit-learn · Optuna · MLflow · SHAP · DVC · Git · Linux
+Machine Learning & Vision: PyTorch · timm · open_clip · BioCLIP 2 · DINOv3 · LightGBM · scikit-learn · Optuna · SHAP
+Data & MLOps:              Python · SQL · DuckDB · Parquet · MLflow · Hydra · FastAPI · Pandas
+Tools:                     Git · Linux
 ```
 
 ## Background
 
-Lookdev Technical Director, Framestore 
-
-CG asset look development on film and episodic productions including How to Train Your Dragon, Fallout SE1, Captain Marvel.   
-
----
-
-## Looking for
-
-ML Engineering, Data Engineering, or Backend Engineering internships   
-Seeking roles where I can apply years of production pipeline experience to scalable machine learning systems.
-
-etiennegodin@duck.com · [linkedin.com/in/etiennegodin](https://linkedin.com/in/etiennegodin) · [github.com/etiennegodin](https://github.com/etiennegodin)
+**Lookdev Technical Director — Framestore** (Sep 2017 – Aug 2025, Montréal, QC)  
+CG asset look development on film and episodic productions including *How to Train Your Dragon* (2025), *Fallout* S1 (2024), *Wonka* (2023), and *Captain Marvel* (2019).
